@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+langchain
+langchain-community
+langchain-experimental
+sentence-transformers
+chromadb
